@@ -49,11 +49,11 @@ proxies:
   down: 55 Mbps
 - name: 🇺🇸美国5
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.21
   port: 35678
   auth-str: dongtaiwang.com
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 20 Mbps
+  down: 20 Mbps
   sni: www.bing.com
   skip-cert-verify: true
   alpn:
@@ -61,11 +61,11 @@ proxies:
   protocol: udp
 - name: 🇺🇸美国6
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.21
   port: 35678
   auth-str: dongtaiwang.com
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 20 Mbps
+  down: 20 Mbps
   sni: www.bing.com
   skip-cert-verify: true
   alpn:
@@ -73,11 +73,11 @@ proxies:
   protocol: udp
 - name: 🇺🇸美国7
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.22
   port: 35678
   auth-str: dongtaiwang.com
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 20 Mbps
+  down: 20 Mbps
   sni: www.bing.com
   skip-cert-verify: true
   alpn:
@@ -85,11 +85,11 @@ proxies:
   protocol: udp
 - name: 🇺🇸美国8
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.22
   port: 35678
   auth-str: dongtaiwang.com
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 20 Mbps
+  down: 20 Mbps
   sni: www.bing.com
   skip-cert-verify: true
   alpn:
@@ -98,7 +98,7 @@ proxies:
 - name: 🇫🇷法国1
   type: hysteria
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -110,7 +110,7 @@ proxies:
 - name: 🇫🇷法国2
   type: hysteria
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
@@ -119,103 +119,123 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 🌍未知1
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+- name: 🇫🇷法国3
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知2
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::10
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国4
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知3
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国5
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知4
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::11
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国6
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知5
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国7
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知6
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::13
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国8
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知7
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国9
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知8
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::15
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国10
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知9
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国11
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🌍未知10
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::16
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇫🇷法国12
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
